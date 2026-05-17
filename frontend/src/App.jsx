@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 
-const BASE_URL = "http://127.0.0.1:8000";
+const BASE_URL = "https://notes-app-os28.onrender.com";
 
 /* ─── TOKENS ─────────────────────────────────────────── */
 const T = {
